@@ -1,4 +1,4 @@
-<img width="1536" height="1024" alt="Formula 1 Data Engineering Journey" src="https://github.com/user-attachments/assets/db001e1f-2422-4c6f-8b51-3cb21822f30f" /><img width="1536" height="1024" alt="Formula 1 Data Engineering Journey" src="https://github.com/user-attachments/assets/ec518276-907c-46e0-b546-9e99517e0c6d" /># Formula 1 Data Engineering Pipeline
+# Formula 1 Data Engineering Pipeline
 
 <img width="1774" height="887" alt="F1 Data Engineering Pipeline" src="https://github.com/user-attachments/assets/4aee1b16-51ed-465e-af3a-65b498111b06" />
 
