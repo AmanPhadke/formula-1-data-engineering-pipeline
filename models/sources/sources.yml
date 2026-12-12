@@ -1,0 +1,13 @@
+sources:
+  - name: staging
+    database: FORMULA  
+    schema: staging  
+    tables:
+      - name: drivers
+      - name: races
+      - name: results
+      - name: lap_times
+
+  - name: stripe
+    tables:
+      - name: payments

@@ -1,0 +1,10 @@
+snapshots:
+  - name: dim_drivers
+    relation: ref('ep_drivers')
+    config:
+      schema: gold
+      database: FORMULA
+      unique_key: DRIVERID
+      strategy: check
+      check_cols: [FORENAME, SURNAME, NATIONALITY, DOB]
+      invalidate_hard_deletes: true

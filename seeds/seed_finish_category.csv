@@ -1,0 +1,5 @@
+finish_category_id,finish_category,description
+1,WIN,Race winner
+2,PODIUM,P2-P3
+3,TOP10,P4-P10
+4,OUTSIDE,P11 or lower / DNF
