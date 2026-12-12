@@ -18,7 +18,8 @@ An end-to-end ELT pipeline that takes raw Formula 1 data from Kaggle, lands it i
 
 ---
 
-<img width="1774" height="887" alt="Formula 1 Data Pipeline Flowchart" src="https://github.com/user-attachments/assets/14327e65-35e8-4b9a-9053-92f61c0292cf" />
+<img width="1536" height="1024" alt="Formula 1 Data Engineering Journey" src="https://github.com/user-attachments/assets/6f47a553-86a8-4e70-8262-a5c00a5c35cd" />
+
 
 ## Architecture
 
