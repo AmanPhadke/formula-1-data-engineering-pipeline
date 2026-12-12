@@ -1,4 +1,6 @@
-# Formula 1 Data Engineering Pipeline
+<img width="1536" height="1024" alt="Formula 1 Data Engineering Journey" src="https://github.com/user-attachments/assets/db001e1f-2422-4c6f-8b51-3cb21822f30f" /><img width="1536" height="1024" alt="Formula 1 Data Engineering Journey" src="https://github.com/user-attachments/assets/ec518276-907c-46e0-b546-9e99517e0c6d" /># Formula 1 Data Engineering Pipeline
+
+<img width="1774" height="887" alt="F1 Data Engineering Pipeline" src="https://github.com/user-attachments/assets/4aee1b16-51ed-465e-af3a-65b498111b06" />
 
 An end-to-end ELT pipeline that takes raw Formula 1 data from Kaggle, lands it in Google Cloud Storage, loads it into Snowflake, and transforms it with dbt through a **bronze → silver → gold** medallion architecture. The gold layer exposes a **star schema** and a **One Big Table (OBT)** for analytics.
 
@@ -15,6 +17,8 @@ An end-to-end ELT pipeline that takes raw Formula 1 data from Kaggle, lands it i
 | Version control | Git / GitHub |
 
 ---
+
+<img width="1774" height="887" alt="Formula 1 Data Pipeline Flowchart" src="https://github.com/user-attachments/assets/14327e65-35e8-4b9a-9053-92f61c0292cf" />
 
 ## Architecture
 
